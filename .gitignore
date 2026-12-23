@@ -35,3 +35,7 @@ build/
 ### VS Code ###
 .vscode/
 node_modules
+
+### IDE / NetBeans forms ###
+.atl/
+*.form
