@@ -24,6 +24,8 @@ public class BdUsuarios extends javax.swing.JPanel {
         cargarTabla();
 
         estilos();
+
+        Tema.aplicar(this);
     }
 
     private void estilos() {
@@ -39,7 +41,7 @@ public class BdUsuarios extends javax.swing.JPanel {
 
         jScrollPane1 = new javax.swing.JScrollPane();
         jTable1 = new javax.swing.JTable();
-        contenedor2 = new LIB.JEImagePanel();
+        contenedor2 = new PanelImagen();
         jScrollPane3 = new javax.swing.JScrollPane();
         tablaUsuarios = new javax.swing.JTable();
         btnEliminar = new javax.swing.JButton();
@@ -209,6 +211,7 @@ public class BdUsuarios extends javax.swing.JPanel {
         crear.setSize(870, 580);
         crear.setLocation(0, 0);
 
+        contenedor2.setLayout(new BorderLayout());
         contenedor2.removeAll();
         contenedor2.add(crear, BorderLayout.CENTER);
         contenedor2.revalidate();
@@ -229,6 +232,7 @@ public class BdUsuarios extends javax.swing.JPanel {
                 editar.setSize(870, 580);
                 editar.setLocation(0, 0);
 
+                contenedor2.setLayout(new BorderLayout());
                 contenedor2.removeAll();
                 contenedor2.add(editar, BorderLayout.CENTER);
                 contenedor2.revalidate();
@@ -250,8 +254,7 @@ public class BdUsuarios extends javax.swing.JPanel {
     }//GEN-LAST:event_btnEditarMouseEntered
 
     private void btnEditarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnEditarMouseExited
-        btnEditar.setForeground(new java.awt.Color(0, 0, 0));
-        btnEditar.setBackground(new java.awt.Color(86, 174, 244,50));
+        Tema.reaplicar(btnEditar);
     }//GEN-LAST:event_btnEditarMouseExited
 
     private void btnEliminarMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnEliminarMouseEntered
@@ -260,8 +263,7 @@ public class BdUsuarios extends javax.swing.JPanel {
     }//GEN-LAST:event_btnEliminarMouseEntered
 
     private void btnEliminarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnEliminarMouseExited
-        btnEliminar.setForeground(new java.awt.Color(0, 0, 0));
-        btnEliminar.setBackground(new java.awt.Color(255, 0, 0,50));
+        Tema.reaplicar(btnEliminar);
     }//GEN-LAST:event_btnEliminarMouseExited
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

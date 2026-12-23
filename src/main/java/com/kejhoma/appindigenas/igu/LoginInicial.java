@@ -21,6 +21,8 @@ public class LoginInicial extends javax.swing.JFrame {
 
         estilos();
 
+        Tema.aplicar(this);
+
     }
 
     @Override
@@ -39,13 +41,13 @@ public class LoginInicial extends javax.swing.JFrame {
     private void initComponents() {
         java.awt.GridBagConstraints gridBagConstraints;
 
-        jEImagePanel1 = new LIB.JEImagePanel();
+        jEImagePanel1 = new PanelImagen();
         jPanelTransparente1 = new LIB.JPanelTransparente();
-        jEImagePanel3 = new LIB.JEImagePanel();
+        jEImagePanel3 = new PanelImagen();
         txtUsuario = new LIB.JTexfieldPH_FielTex();
-        jEImagePanel2 = new LIB.JEImagePanel();
+        jEImagePanel2 = new PanelImagen();
         jLabel1 = new javax.swing.JLabel();
-        jEImagePanel4 = new LIB.JEImagePanel();
+        jEImagePanel4 = new PanelImagen();
         btnIngresar = new javax.swing.JButton();
         txtContrasenia = new LIB.JTexfieldPH_Password();
 
@@ -254,8 +256,7 @@ public class LoginInicial extends javax.swing.JFrame {
     }// GEN-LAST:event_btnIngresarMouseEntered
 
     private void btnIngresarMouseExited(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnIngresarMouseExited
-        btnIngresar.setForeground(new Color(0, 204, 204));
-        btnIngresar.setBackground(new Color(86, 174, 244, 50));
+        Tema.reaplicar(btnIngresar);
     }// GEN-LAST:event_btnIngresarMouseExited
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

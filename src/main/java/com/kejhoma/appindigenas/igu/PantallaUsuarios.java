@@ -20,6 +20,8 @@ public class PantallaUsuarios extends javax.swing.JFrame {
 
         estilos();
 
+        Tema.aplicar(this);
+
     }
 
     private void estilos() {
@@ -32,7 +34,7 @@ public class PantallaUsuarios extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanelTransparente1 = new LIB.JPanelTransparente();
-        jEImagePanel1 = new LIB.JEImagePanel();
+        jEImagePanel1 = new PanelImagen();
         jScrollPane1 = new javax.swing.JScrollPane();
         tablaIndigenas = new javax.swing.JTable();
         jLabel1 = new javax.swing.JLabel();
@@ -164,7 +166,7 @@ public class PantallaUsuarios extends javax.swing.JFrame {
     }//GEN-LAST:event_btnCerrarSesionMouseEntered
 
     private void btnCerrarSesionMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnCerrarSesionMouseExited
-        btnCerrarSesion.setForeground(new java.awt.Color(0, 204, 204));
+        Tema.reaplicar(btnCerrarSesion);
     }//GEN-LAST:event_btnCerrarSesionMouseExited
 
     private void btnCerrarSesionActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCerrarSesionActionPerformed

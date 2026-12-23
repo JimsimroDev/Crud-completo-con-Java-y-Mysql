@@ -29,6 +29,8 @@ public class CrearUsu extends javax.swing.JPanel {
                 cmbRol.addItem(rol.getNombreRol());
             }
         }
+
+        Tema.aplicar(this);
     }
 
     private void estilos() {
@@ -42,7 +44,7 @@ public class CrearUsu extends javax.swing.JPanel {
     // Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        contieneUsuarios = new LIB.JEImagePanel();
+        contieneUsuarios = new PanelImagen();
         jPanelTransparente1 = new LIB.JPanelTransparente();
         btnLimpiar = new javax.swing.JButton();
         jLabel6 = new javax.swing.JLabel();
@@ -201,6 +203,7 @@ public class CrearUsu extends javax.swing.JPanel {
             mostrarU.setSize(870, 580);
             mostrarU.setLocation(0, 0);
 
+            contieneUsuarios.setLayout(new BorderLayout());
             contieneUsuarios.removeAll();
             contieneUsuarios.add(mostrarU, BorderLayout.CENTER);
             contieneUsuarios.revalidate();
@@ -216,8 +219,7 @@ public class CrearUsu extends javax.swing.JPanel {
     }// GEN-LAST:event_btnGuardaMouseEntered
 
     private void btnGuardaMouseExited(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnGuardaMouseExited
-        btnGuarda.setForeground(Color.black);
-        btnGuarda.setBackground(new Color(86, 174, 244, 50));
+        Tema.reaplicar(btnGuarda);
     }// GEN-LAST:event_btnGuardaMouseExited
 
     private void btnLimpiarMouseEntered(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnLimpiarMouseEntered
@@ -226,8 +228,7 @@ public class CrearUsu extends javax.swing.JPanel {
     }// GEN-LAST:event_btnLimpiarMouseEntered
 
     private void btnLimpiarMouseExited(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnLimpiarMouseExited
-        btnLimpiar.setForeground(Color.black);
-        btnLimpiar.setBackground(new Color(86, 174, 244, 50));
+        Tema.reaplicar(btnLimpiar);
     }// GEN-LAST:event_btnLimpiarMouseExited
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
