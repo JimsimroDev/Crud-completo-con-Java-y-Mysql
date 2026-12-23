@@ -41,7 +41,7 @@ public class BdUsuarios extends javax.swing.JPanel {
 
         jScrollPane1 = new javax.swing.JScrollPane();
         jTable1 = new javax.swing.JTable();
-        contenedor2 = new PanelImagen();
+        contenedor2 = new javax.swing.JPanel();
         jScrollPane3 = new javax.swing.JScrollPane();
         tablaUsuarios = new javax.swing.JTable();
         btnEliminar = new javax.swing.JButton();
@@ -270,7 +270,7 @@ public class BdUsuarios extends javax.swing.JPanel {
     private javax.swing.JButton btnCrear;
     private javax.swing.JButton btnEditar;
     private javax.swing.JButton btnEliminar;
-    private LIB.JEImagePanel contenedor2;
+    private javax.swing.JPanel contenedor2;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane3;
     private javax.swing.JTable jTable1;

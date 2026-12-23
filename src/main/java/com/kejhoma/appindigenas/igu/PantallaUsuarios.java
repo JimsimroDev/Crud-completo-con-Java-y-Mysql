@@ -34,7 +34,7 @@ public class PantallaUsuarios extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanelTransparente1 = new LIB.JPanelTransparente();
-        jEImagePanel1 = new PanelImagen();
+        jEImagePanel1 = new javax.swing.JPanel();
         jScrollPane1 = new javax.swing.JScrollPane();
         tablaIndigenas = new javax.swing.JTable();
         jLabel1 = new javax.swing.JLabel();
@@ -179,7 +179,7 @@ public class PantallaUsuarios extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnCerrarSesion;
-    private LIB.JEImagePanel jEImagePanel1;
+    private javax.swing.JPanel jEImagePanel1;
     private javax.swing.JLabel jLabel1;
     private LIB.JPanelTransparente jPanelTransparente1;
     private javax.swing.JScrollPane jScrollPane1;
