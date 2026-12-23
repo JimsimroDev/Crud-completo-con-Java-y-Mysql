@@ -30,9 +30,10 @@ public class BdIndigenas extends javax.swing.JFrame {
 
         initComponents();
 
-        guardarColoresClaros();
-
         setIconImage(getIconImage());
+
+        actualizarIconoOscuro();
+        Tema.aplicar(this);
     }
 
     public Image getIconImage() {
@@ -75,9 +76,9 @@ public class BdIndigenas extends javax.swing.JFrame {
         });
 
         contenedor.setBackground(new java.awt.Color(153, 255, 153));
-        contenedor.setMinimumSize(new java.awt.Dimension(870, 580));
+        contenedor.setMinimumSize(new java.awt.Dimension(870, 532));
         contenedor.setOpaque(false);
-        contenedor.setPreferredSize(new java.awt.Dimension(870, 580));
+        contenedor.setPreferredSize(new java.awt.Dimension(870, 532));
         contenedor.setRequestFocusEnabled(false);
 
         tablaIndigenas.setBackground(new java.awt.Color(166, 164, 158));
@@ -218,8 +219,6 @@ public class BdIndigenas extends javax.swing.JFrame {
                                 .addComponent(btnAgregar, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(120, 120, 120)
                                 .addComponent(btnEditar, javax.swing.GroupLayout.PREFERRED_SIZE, 178, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addGap(68, 68, 68)
-                                .addComponent(btnOscuro, javax.swing.GroupLayout.PREFERRED_SIZE, 54, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(120, 120, 120)
                                 .addComponent(btnEliminar, javax.swing.GroupLayout.PREFERRED_SIZE, 164, javax.swing.GroupLayout.PREFERRED_SIZE)))
                         .addGap(0, 4, Short.MAX_VALUE))
@@ -235,9 +234,6 @@ public class BdIndigenas extends javax.swing.JFrame {
                 .addGroup(contenedorLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(btnAgregar, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnEditar, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(contenedorLayout.createSequentialGroup()
-                        .addGap(16, 16, 16)
-                        .addComponent(btnOscuro))
                     .addComponent(btnEliminar, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(10, 10, 10)
                 .addGroup(contenedorLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -326,20 +322,18 @@ public class BdIndigenas extends javax.swing.JFrame {
                 .addGap(130, 130, 130))
         );
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
-                .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(contenedor, javax.swing.GroupLayout.DEFAULT_SIZE, 887, Short.MAX_VALUE))
-        );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-            .addComponent(contenedor, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE)
-        );
+        javax.swing.JPanel barraSuperior = new javax.swing.JPanel(new java.awt.FlowLayout(java.awt.FlowLayout.RIGHT, 10, 8));
+        barraSuperior.setOpaque(false);
+        barraSuperior.add(btnOscuro);
+
+        javax.swing.JPanel zonaContenido = new javax.swing.JPanel(new java.awt.BorderLayout());
+        zonaContenido.setOpaque(false);
+        zonaContenido.add(barraSuperior, java.awt.BorderLayout.NORTH);
+        zonaContenido.add(contenedor, java.awt.BorderLayout.CENTER);
+
+        getContentPane().setLayout(new java.awt.BorderLayout());
+        getContentPane().add(jPanel2, java.awt.BorderLayout.WEST);
+        getContentPane().add(zonaContenido, java.awt.BorderLayout.CENTER);
 
         pack();
         setLocationRelativeTo(null);
@@ -359,7 +353,7 @@ public class BdIndigenas extends javax.swing.JFrame {
     }//GEN-LAST:event_formWindowOpened
 
     private void btnEditarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnEditarMouseExited
-        btnEditar.setForeground(modoOscuro ? Color.WHITE : Color.BLACK);
+        Tema.reaplicar(btnEditar);
     }//GEN-LAST:event_btnEditarMouseExited
 
     private void btnEditarMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnEditarMouseEntered
@@ -388,7 +382,7 @@ public class BdIndigenas extends javax.swing.JFrame {
     }//GEN-LAST:event_btnCerrarSesionActionPerformed
 
     private void btnCerrarSesionMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnCerrarSesionMouseExited
-        btnCerrarSesion.setForeground(new java.awt.Color(0, 0, 0));
+        Tema.reaplicar(btnCerrarSesion);
     }//GEN-LAST:event_btnCerrarSesionMouseExited
 
     private void btnAgregarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAgregarActionPerformed
@@ -396,6 +390,7 @@ public class BdIndigenas extends javax.swing.JFrame {
         agrgar.setSize(870, 580);
         //agrgar.setLocation(0, 0);
 
+        contenedor.setLayout(new java.awt.BorderLayout());
         contenedor.removeAll();
         contenedor.add(agrgar, BorderLayout.CENTER);
         contenedor.revalidate();
@@ -404,7 +399,7 @@ public class BdIndigenas extends javax.swing.JFrame {
     }//GEN-LAST:event_btnAgregarActionPerformed
 
     private void btnAgregarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnAgregarMouseExited
-        btnAgregar.setForeground(modoOscuro ? Color.WHITE : Color.BLACK);
+        Tema.reaplicar(btnAgregar);
     }//GEN-LAST:event_btnAgregarMouseExited
 
     private void btnAgregarMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnAgregarMouseEntered
@@ -417,6 +412,7 @@ public class BdIndigenas extends javax.swing.JFrame {
         mostrarU.setSize(870, 580);
         mostrarU.setLocation(0, 0);
 
+        contenedor.setLayout(new java.awt.BorderLayout());
         contenedor.removeAll();
         contenedor.add(mostrarU, BorderLayout.CENTER);
         contenedor.revalidate();
@@ -453,8 +449,7 @@ public class BdIndigenas extends javax.swing.JFrame {
     }//GEN-LAST:event_btnEliminarActionPerformed
 
     private void btnEliminarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnEliminarMouseExited
-        btnEliminar.setForeground(modoOscuro ? Color.WHITE : Color.BLACK);
-
+        Tema.reaplicar(btnEliminar);
     }//GEN-LAST:event_btnEliminarMouseExited
 
     private void btnEliminarMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnEliminarMouseEntered
@@ -479,7 +474,8 @@ public class BdIndigenas extends javax.swing.JFrame {
                 edtidar.setSize(870, 580);
                 //agrgar.setLocation(0, 0);
 
-                contenedor.removeAll();
+                contenedor.setLayout(new java.awt.BorderLayout());
+        contenedor.removeAll();
                 contenedor.add(edtidar, BorderLayout.CENTER);
                 contenedor.revalidate();
                 contenedor.repaint();
@@ -494,109 +490,14 @@ public class BdIndigenas extends javax.swing.JFrame {
 
     }//GEN-LAST:event_btnEditarActionPerformed
 
-    boolean modoOscuro = false;
-
-    private Color fondoPanelClaro;
-    private Color fondoContenedorClaro;
-    private Color fondoContentPaneClaro;
-    private Color fondoTablaClaro;
-    private Color fondoTxtIP1Claro;
-    private Color fondoViewportClaro;
-    private Color fgTxtUserClaro;
-    private Color fgTxtIP1Claro;
-    private Color fgTablaClaro;
-    private Color bgBtnUsuariosClaro;
-    private Color bgBtnCerrarSesionClaro;
-    private Color bgBtnInicioClaro;
-    private Color fgBtnUsuariosClaro;
-    private Color fgBtnCerrarSesionClaro;
-    private Color fgBtnInicioClaro;
-    private Color fgBtnAgregarClaro;
-    private Color fgBtnEditarClaro;
-    private Color fgBtnEliminarClaro;
-    private boolean coloresClarosGuardados = false;
-
-    private void guardarColoresClaros() {
-        fondoPanelClaro = jPanel2.getBackground();
-        fondoContenedorClaro = contenedor.getBackground();
-        fondoContentPaneClaro = getContentPane().getBackground();
-        fondoTablaClaro = tablaIndigenas.getBackground();
-        fondoTxtIP1Claro = txtIP1.getBackground();
-        fondoViewportClaro = jScrollPane1.getViewport().getBackground();
-        fgTxtUserClaro = txtUser.getForeground();
-        fgTxtIP1Claro = txtIP1.getForeground();
-        fgTablaClaro = tablaIndigenas.getForeground();
-        bgBtnUsuariosClaro = btnUsuarios.getBackground();
-        bgBtnCerrarSesionClaro = btnCerrarSesion.getBackground();
-        bgBtnInicioClaro = btnInicio.getBackground();
-        fgBtnUsuariosClaro = btnUsuarios.getForeground();
-        fgBtnCerrarSesionClaro = btnCerrarSesion.getForeground();
-        fgBtnInicioClaro = btnInicio.getForeground();
-        fgBtnAgregarClaro = btnAgregar.getForeground();
-        fgBtnEditarClaro = btnEditar.getForeground();
-        fgBtnEliminarClaro = btnEliminar.getForeground();
-        coloresClarosGuardados = true;
-    }
-
     private void btnOscuroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnOscuroActionPerformed
-        modoOscuro = !modoOscuro;
-        aplicarModoOscuro(modoOscuro);
+        Tema.alternar();
+        actualizarIconoOscuro();
     }//GEN-LAST:event_btnOscuroActionPerformed
 
-    private void aplicarModoOscuro(boolean activo) {
-        if (!coloresClarosGuardados) {
-            guardarColoresClaros();
-        }
-        if (activo) {
-            Color fondoPanelOscuro = new Color(40, 42, 45);
-            Color fondoContenidoOscuro = new Color(55, 58, 62);
-
-            getContentPane().setBackground(new Color(30, 31, 34));
-            jPanel2.setBackground(fondoPanelOscuro);
-            contenedor.setBackground(new Color(30, 31, 34));
-            tablaIndigenas.setBackground(fondoContenidoOscuro);
-            tablaIndigenas.setForeground(Color.WHITE);
-            jScrollPane1.getViewport().setBackground(fondoContenidoOscuro);
-            txtUser.setForeground(Color.WHITE);
-            txtIP1.setBackground(fondoContenidoOscuro);
-            txtIP1.setForeground(Color.WHITE);
-
-            btnUsuarios.setBackground(fondoPanelOscuro);
-            btnUsuarios.setForeground(Color.WHITE);
-            btnCerrarSesion.setBackground(fondoPanelOscuro);
-            btnCerrarSesion.setForeground(Color.WHITE);
-            btnInicio.setBackground(fondoPanelOscuro);
-            btnInicio.setForeground(Color.WHITE);
-
-            btnAgregar.setForeground(Color.WHITE);
-            btnEditar.setForeground(Color.WHITE);
-            btnEliminar.setForeground(Color.WHITE);
-
-            btnOscuro.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/modoLike.png")));
-        } else {
-            getContentPane().setBackground(fondoContentPaneClaro);
-            jPanel2.setBackground(fondoPanelClaro);
-            contenedor.setBackground(fondoContenedorClaro);
-            tablaIndigenas.setBackground(fondoTablaClaro);
-            tablaIndigenas.setForeground(fgTablaClaro);
-            jScrollPane1.getViewport().setBackground(fondoViewportClaro);
-            txtUser.setForeground(fgTxtUserClaro);
-            txtIP1.setBackground(fondoTxtIP1Claro);
-            txtIP1.setForeground(fgTxtIP1Claro);
-
-            btnUsuarios.setBackground(bgBtnUsuariosClaro);
-            btnUsuarios.setForeground(fgBtnUsuariosClaro);
-            btnCerrarSesion.setBackground(bgBtnCerrarSesionClaro);
-            btnCerrarSesion.setForeground(fgBtnCerrarSesionClaro);
-            btnInicio.setBackground(bgBtnInicioClaro);
-            btnInicio.setForeground(fgBtnInicioClaro);
-
-            btnAgregar.setForeground(fgBtnAgregarClaro);
-            btnEditar.setForeground(fgBtnEditarClaro);
-            btnEliminar.setForeground(fgBtnEliminarClaro);
-
-            btnOscuro.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/modoDark.png")));
-        }
+    private void actualizarIconoOscuro() {
+        String ruta = Tema.isModoOscuro() ? "/img/modoLike.png" : "/img/modoDark.png";
+        btnOscuro.setIcon(new javax.swing.ImageIcon(getClass().getResource(ruta)));
     }
 
     private void btnCerrarSesionMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnCerrarSesionMouseEntered

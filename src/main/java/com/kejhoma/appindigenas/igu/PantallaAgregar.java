@@ -20,6 +20,8 @@ public class PantallaAgregar extends javax.swing.JPanel {
 
         estilos();
 
+        Tema.aplicar(this);
+
     }
 
     private void estilos() {
@@ -32,7 +34,7 @@ public class PantallaAgregar extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jEImagePanel2 = new LIB.JEImagePanel();
+        jEImagePanel2 = new PanelImagen();
         jPanelTransparente1 = new LIB.JPanelTransparente();
         btnLimpiar = new javax.swing.JButton();
         jLabel6 = new javax.swing.JLabel();
@@ -229,7 +231,7 @@ public class PantallaAgregar extends javax.swing.JPanel {
     }//GEN-LAST:event_btnGuardaMouseEntered
 
     private void btnGuardaMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnGuardaMouseExited
-        btnGuarda.setForeground(new java.awt.Color(0, 0, 0));
+        Tema.reaplicar(btnGuarda);
     }//GEN-LAST:event_btnGuardaMouseExited
 
     private void btnLimpiarMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnLimpiarMouseEntered
@@ -237,7 +239,7 @@ public class PantallaAgregar extends javax.swing.JPanel {
     }//GEN-LAST:event_btnLimpiarMouseEntered
 
     private void btnLimpiarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnLimpiarMouseExited
-        btnLimpiar.setForeground(new java.awt.Color(0, 0, 0));
+        Tema.reaplicar(btnLimpiar);
     }//GEN-LAST:event_btnLimpiarMouseExited
 
     private void txtNumeroDocMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtNumeroDocMouseClicked
