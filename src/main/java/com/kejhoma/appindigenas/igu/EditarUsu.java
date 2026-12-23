@@ -64,7 +64,7 @@ public class EditarUsu extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        contieneUsuarios = new PanelImagen();
+        contieneUsuarios = new javax.swing.JPanel();
         jPanelTransparente1 = new LIB.JPanelTransparente();
         btnLimpiar = new javax.swing.JButton();
         jLabel6 = new javax.swing.JLabel();
@@ -75,8 +75,6 @@ public class EditarUsu extends javax.swing.JPanel {
         btnGuarda = new javax.swing.JButton();
         txtContrasenia = new LIB.JTexfieldPH_Password();
         txtUsuario = new LIB.JTexfieldPH_FielTex();
-
-        contieneUsuarios.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/indigenasCauca.png"))); // NOI18N
 
         jPanelTransparente1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
@@ -253,7 +251,7 @@ public class EditarUsu extends javax.swing.JPanel {
     private javax.swing.JButton btnGuarda;
     private javax.swing.JButton btnLimpiar;
     private javax.swing.JComboBox<String> cmbRol;
-    private LIB.JEImagePanel contieneUsuarios;
+    private javax.swing.JPanel contieneUsuarios;
     private javax.swing.JLabel jLabel10;
     private javax.swing.JLabel jLabel11;
     private javax.swing.JLabel jLabel6;
