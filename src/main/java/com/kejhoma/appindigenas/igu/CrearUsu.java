@@ -38,7 +38,8 @@ public class CrearUsu extends javax.swing.JPanel {
     }
 
     @SuppressWarnings("unchecked")
-    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    // <editor-fold defaultstate="collapsed" desc="Generated
+    // Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
         contieneUsuarios = new LIB.JEImagePanel();
@@ -57,7 +58,7 @@ public class CrearUsu extends javax.swing.JPanel {
 
         jPanelTransparente1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        btnLimpiar.setBackground(new Color(86, 174, 244,50));
+        btnLimpiar.setBackground(new Color(86, 174, 244, 50));
         btnLimpiar.setFont(new java.awt.Font("Segoe UI Symbol", 0, 24)); // NOI18N
         btnLimpiar.setForeground(new java.awt.Color(0, 0, 0));
         btnLimpiar.setText("Limpiar");
@@ -65,6 +66,7 @@ public class CrearUsu extends javax.swing.JPanel {
             public void mouseEntered(java.awt.event.MouseEvent evt) {
                 btnLimpiarMouseEntered(evt);
             }
+
             public void mouseExited(java.awt.event.MouseEvent evt) {
                 btnLimpiarMouseExited(evt);
             }
@@ -102,7 +104,7 @@ public class CrearUsu extends javax.swing.JPanel {
         cmbRol.setOpaque(false);
         jPanelTransparente1.add(cmbRol, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 360, 210, -1));
 
-        btnGuarda.setBackground(new Color(86, 174, 244,50));
+        btnGuarda.setBackground(new Color(86, 174, 244, 50));
         btnGuarda.setFont(new java.awt.Font("Segoe UI Symbol", 0, 24)); // NOI18N
         btnGuarda.setForeground(new java.awt.Color(0, 0, 0));
         btnGuarda.setText("Guardar");
@@ -110,6 +112,7 @@ public class CrearUsu extends javax.swing.JPanel {
             public void mouseEntered(java.awt.event.MouseEvent evt) {
                 btnGuardaMouseEntered(evt);
             }
+
             public void mouseExited(java.awt.event.MouseEvent evt) {
                 btnGuardaMouseExited(evt);
             }
@@ -121,8 +124,9 @@ public class CrearUsu extends javax.swing.JPanel {
         });
         jPanelTransparente1.add(btnGuarda, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 500, 140, -1));
 
-        txtContrasenia.setBackground(new Color(0,0,0,0));
-        txtContrasenia.setBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 2, 0, new java.awt.Color(255, 255, 255)));
+        txtContrasenia.setBackground(new Color(0, 0, 0, 0));
+        txtContrasenia
+                .setBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 2, 0, new java.awt.Color(255, 255, 255)));
         txtContrasenia.setForeground(new java.awt.Color(0, 204, 204));
         txtContrasenia.setHorizontalAlignment(javax.swing.JTextField.CENTER);
         txtContrasenia.setFont(new java.awt.Font("Segoe UI Symbol", 0, 14)); // NOI18N
@@ -131,8 +135,9 @@ public class CrearUsu extends javax.swing.JPanel {
         txtContrasenia.setPlaceholder("Contraseña");
         jPanelTransparente1.add(txtContrasenia, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 250, -1, 30));
 
-        txtUsuario.setBackground(new Color(0,0,0,0));
-        txtUsuario.setBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 2, 0, new java.awt.Color(255, 255, 255)));
+        txtUsuario.setBackground(new Color(0, 0, 0, 0));
+        txtUsuario
+                .setBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 2, 0, new java.awt.Color(255, 255, 255)));
         txtUsuario.setForeground(new java.awt.Color(0, 204, 204));
         txtUsuario.setHorizontalAlignment(javax.swing.JTextField.CENTER);
         txtUsuario.setFont(new java.awt.Font("Segoe UI Symbol", 0, 14)); // NOI18N
@@ -144,85 +149,86 @@ public class CrearUsu extends javax.swing.JPanel {
         javax.swing.GroupLayout contieneUsuariosLayout = new javax.swing.GroupLayout(contieneUsuarios);
         contieneUsuarios.setLayout(contieneUsuariosLayout);
         contieneUsuariosLayout.setHorizontalGroup(
-            contieneUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(contieneUsuariosLayout.createSequentialGroup()
-                .addGap(240, 240, 240)
-                .addComponent(jPanelTransparente1, javax.swing.GroupLayout.PREFERRED_SIZE, 450, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(179, Short.MAX_VALUE))
-        );
+                contieneUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGroup(contieneUsuariosLayout.createSequentialGroup()
+                                .addGap(240, 240, 240)
+                                .addComponent(jPanelTransparente1, javax.swing.GroupLayout.PREFERRED_SIZE, 450,
+                                        javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addContainerGap(179, Short.MAX_VALUE)));
         contieneUsuariosLayout.setVerticalGroup(
-            contieneUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(contieneUsuariosLayout.createSequentialGroup()
-                .addGap(10, 10, 10)
-                .addComponent(jPanelTransparente1, javax.swing.GroupLayout.PREFERRED_SIZE, 550, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-        );
+                contieneUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGroup(contieneUsuariosLayout.createSequentialGroup()
+                                .addGap(10, 10, 10)
+                                .addComponent(jPanelTransparente1, javax.swing.GroupLayout.PREFERRED_SIZE, 550,
+                                        javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
         layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(contieneUsuarios, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-        );
+                layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(contieneUsuarios, javax.swing.GroupLayout.DEFAULT_SIZE,
+                                javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE));
         layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(contieneUsuarios, javax.swing.GroupLayout.PREFERRED_SIZE, 562, Short.MAX_VALUE)
-        );
+                layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(contieneUsuarios, javax.swing.GroupLayout.PREFERRED_SIZE, 562, Short.MAX_VALUE));
     }// </editor-fold>//GEN-END:initComponents
 
-    private void btnLimpiarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnLimpiarActionPerformed
+    private void btnLimpiarActionPerformed(java.awt.event.ActionEvent evt) {// GEN-FIRST:event_btnLimpiarActionPerformed
         cmbRol.setSelectedItem(0);
         txtUsuario.setText("");
         txtContrasenia.setText("");
-    }//GEN-LAST:event_btnLimpiarActionPerformed
+    }// GEN-LAST:event_btnLimpiarActionPerformed
 
-    private void btnGuardaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnGuardaActionPerformed
-        
-        if(txtUsuario.getText().isEmpty() || txtContrasenia.getText().isEmpty() ||cmbRol.getSelectedIndex()==0){
-        JOptionPane.showMessageDialog(jPanelTransparente1, "Debes llenar todos campos");
-    }else{
-        
-        String rol = (String) cmbRol.getSelectedItem();
-        String usuario = txtUsuario.getText();
-        String contra = txtContrasenia.getText();
+    private void btnGuardaActionPerformed(java.awt.event.ActionEvent evt) {// GEN-FIRST:event_btnGuardaActionPerformed
 
-        control.crearUsuario(usuario, contra, rol);
-//        
-        JOptionPane.showMessageDialog(null, "Usuario creado correctamente");
-//        txtUsuario.setText("");
-//        txtContrasenia.setText("");
-        BdUsuarios mostrarU = new BdUsuarios();
-        mostrarU.setSize(870, 580);
-        mostrarU.setLocation(0, 0);
+        char[] contrasena = txtContrasenia.getPassword();
+        if (txtUsuario.getText().isEmpty() || String.copyValueOf(contrasena).isEmpty()
+                || cmbRol.getSelectedIndex() == 0) {
+            JOptionPane.showMessageDialog(jPanelTransparente1, "Debes llenar todos campos");
+        } else {
 
-        contieneUsuarios.removeAll();
-        contieneUsuarios.add(mostrarU, BorderLayout.CENTER);
-        contieneUsuarios.revalidate();
-        contieneUsuarios.repaint();
-        
+            String rol = (String) cmbRol.getSelectedItem();
+            String usuario = txtUsuario.getText();
+            char[] contra = txtContrasenia.getPassword();
+
+            control.crearUsuario(usuario, String.copyValueOf(contra), rol);
+            //
+            JOptionPane.showMessageDialog(null, "Usuario creado correctamente");
+            // txtUsuario.setText("");
+            // txtContrasenia.setText("");
+            BdUsuarios mostrarU = new BdUsuarios();
+            mostrarU.setSize(870, 580);
+            mostrarU.setLocation(0, 0);
+
+            contieneUsuarios.removeAll();
+            contieneUsuarios.add(mostrarU, BorderLayout.CENTER);
+            contieneUsuarios.revalidate();
+            contieneUsuarios.repaint();
+
         }
 
-    }//GEN-LAST:event_btnGuardaActionPerformed
+    }// GEN-LAST:event_btnGuardaActionPerformed
 
-    private void btnGuardaMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnGuardaMouseEntered
+    private void btnGuardaMouseEntered(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnGuardaMouseEntered
         btnGuarda.setForeground(Color.white);
         btnGuarda.setBackground(new Color(86, 174, 244));
-    }//GEN-LAST:event_btnGuardaMouseEntered
+    }// GEN-LAST:event_btnGuardaMouseEntered
 
-    private void btnGuardaMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnGuardaMouseExited
+    private void btnGuardaMouseExited(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnGuardaMouseExited
         btnGuarda.setForeground(Color.black);
-        btnGuarda.setBackground(new Color(86, 174, 244,50));
-    }//GEN-LAST:event_btnGuardaMouseExited
+        btnGuarda.setBackground(new Color(86, 174, 244, 50));
+    }// GEN-LAST:event_btnGuardaMouseExited
 
-    private void btnLimpiarMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnLimpiarMouseEntered
+    private void btnLimpiarMouseEntered(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnLimpiarMouseEntered
         btnLimpiar.setForeground(Color.white);
         btnLimpiar.setBackground(new Color(86, 174, 244));
-    }//GEN-LAST:event_btnLimpiarMouseEntered
+    }// GEN-LAST:event_btnLimpiarMouseEntered
 
-    private void btnLimpiarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnLimpiarMouseExited
+    private void btnLimpiarMouseExited(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnLimpiarMouseExited
         btnLimpiar.setForeground(Color.black);
-        btnLimpiar.setBackground(new Color(86, 174, 244,50));
-    }//GEN-LAST:event_btnLimpiarMouseExited
+        btnLimpiar.setBackground(new Color(86, 174, 244, 50));
+    }// GEN-LAST:event_btnLimpiarMouseExited
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnGuarda;

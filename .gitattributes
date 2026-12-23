@@ -1,0 +1,17 @@
+# Normalize text files to LF in the repository
+* text=auto eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.jar binary
+*.class binary
+*.pdf binary
+*.zip binary
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
