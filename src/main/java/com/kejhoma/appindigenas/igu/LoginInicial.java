@@ -34,7 +34,8 @@ public class LoginInicial extends javax.swing.JFrame {
     }
 
     @SuppressWarnings("unchecked")
-    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    // <editor-fold defaultstate="collapsed" desc="Generated
+    // Code">//GEN-BEGIN:initComponents
     private void initComponents() {
         java.awt.GridBagConstraints gridBagConstraints;
 
@@ -61,13 +62,11 @@ public class LoginInicial extends javax.swing.JFrame {
         javax.swing.GroupLayout jEImagePanel3Layout = new javax.swing.GroupLayout(jEImagePanel3);
         jEImagePanel3.setLayout(jEImagePanel3Layout);
         jEImagePanel3Layout.setHorizontalGroup(
-            jEImagePanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 0, Short.MAX_VALUE)
-        );
+                jEImagePanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGap(0, 0, Short.MAX_VALUE));
         jEImagePanel3Layout.setVerticalGroup(
-            jEImagePanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 0, Short.MAX_VALUE)
-        );
+                jEImagePanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGap(0, 0, Short.MAX_VALUE));
 
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
@@ -78,8 +77,9 @@ public class LoginInicial extends javax.swing.JFrame {
         gridBagConstraints.insets = new java.awt.Insets(78, 80, 0, 0);
         jPanelTransparente1.add(jEImagePanel3, gridBagConstraints);
 
-        txtUsuario.setBackground(new Color(0,0,0,0));
-        txtUsuario.setBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 2, 0, new java.awt.Color(255, 255, 255)));
+        txtUsuario.setBackground(new Color(0, 0, 0, 0));
+        txtUsuario
+                .setBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 2, 0, new java.awt.Color(255, 255, 255)));
         txtUsuario.setForeground(new java.awt.Color(255, 255, 255));
         txtUsuario.setHorizontalAlignment(javax.swing.JTextField.CENTER);
         txtUsuario.setToolTipText("");
@@ -103,13 +103,11 @@ public class LoginInicial extends javax.swing.JFrame {
         javax.swing.GroupLayout jEImagePanel2Layout = new javax.swing.GroupLayout(jEImagePanel2);
         jEImagePanel2.setLayout(jEImagePanel2Layout);
         jEImagePanel2Layout.setHorizontalGroup(
-            jEImagePanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 130, Short.MAX_VALUE)
-        );
+                jEImagePanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGap(0, 130, Short.MAX_VALUE));
         jEImagePanel2Layout.setVerticalGroup(
-            jEImagePanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 130, Short.MAX_VALUE)
-        );
+                jEImagePanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGap(0, 130, Short.MAX_VALUE));
 
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 1;
@@ -137,13 +135,11 @@ public class LoginInicial extends javax.swing.JFrame {
         javax.swing.GroupLayout jEImagePanel4Layout = new javax.swing.GroupLayout(jEImagePanel4);
         jEImagePanel4.setLayout(jEImagePanel4Layout);
         jEImagePanel4Layout.setHorizontalGroup(
-            jEImagePanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 30, Short.MAX_VALUE)
-        );
+                jEImagePanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGap(0, 30, Short.MAX_VALUE));
         jEImagePanel4Layout.setVerticalGroup(
-            jEImagePanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 30, Short.MAX_VALUE)
-        );
+                jEImagePanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGap(0, 30, Short.MAX_VALUE));
 
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
@@ -154,7 +150,7 @@ public class LoginInicial extends javax.swing.JFrame {
         gridBagConstraints.insets = new java.awt.Insets(54, 80, 0, 0);
         jPanelTransparente1.add(jEImagePanel4, gridBagConstraints);
 
-        btnIngresar.setBackground(new java.awt.Color(86, 174, 244,50));
+        btnIngresar.setBackground(new java.awt.Color(86, 174, 244, 50));
         btnIngresar.setFont(new java.awt.Font("Segoe UI Symbol", 0, 24)); // NOI18N
         btnIngresar.setForeground(new java.awt.Color(0, 204, 204));
         btnIngresar.setText("Ingresar");
@@ -162,6 +158,7 @@ public class LoginInicial extends javax.swing.JFrame {
             public void mouseEntered(java.awt.event.MouseEvent evt) {
                 btnIngresarMouseEntered(evt);
             }
+
             public void mouseExited(java.awt.event.MouseEvent evt) {
                 btnIngresarMouseExited(evt);
             }
@@ -181,8 +178,9 @@ public class LoginInicial extends javax.swing.JFrame {
         gridBagConstraints.insets = new java.awt.Insets(28, 10, 28, 0);
         jPanelTransparente1.add(btnIngresar, gridBagConstraints);
 
-        txtContrasenia.setBackground(new Color(0,0,0,0));
-        txtContrasenia.setBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 2, 0, new java.awt.Color(255, 255, 255)));
+        txtContrasenia.setBackground(new Color(0, 0, 0, 0));
+        txtContrasenia
+                .setBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 2, 0, new java.awt.Color(255, 255, 255)));
         txtContrasenia.setForeground(new java.awt.Color(255, 255, 255));
         txtContrasenia.setHorizontalAlignment(javax.swing.JTextField.CENTER);
         txtContrasenia.setFont(new java.awt.Font("Segoe UI Symbol", 0, 24)); // NOI18N
@@ -209,32 +207,34 @@ public class LoginInicial extends javax.swing.JFrame {
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jEImagePanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-        );
+                layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(jEImagePanel1, javax.swing.GroupLayout.DEFAULT_SIZE,
+                                javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE));
         layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jEImagePanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-        );
+                layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(jEImagePanel1, javax.swing.GroupLayout.DEFAULT_SIZE,
+                                javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE));
 
         pack();
         setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
-    private void btnIngresarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnIngresarActionPerformed
+    private void btnIngresarActionPerformed(java.awt.event.ActionEvent evt) {// GEN-FIRST:event_btnIngresarActionPerformed
         String usuario = txtUsuario.getText();
-        String contrasena = txtContrasenia.getText();
-        User usr = control.validarUsuario(usuario, contrasena);
+        char contrasena[] = txtContrasenia.getPassword();
+        User usr = control.validarUsuario(usuario, String.copyValueOf(contrasena));
 
         if (usr != null) {
             String rol = usr.getUnRol().getNombreRol();
 
-            if ("administrador".equals(rol)) {
+            if ("ADMIN".equals(rol)) {
                 JOptionPane.showMessageDialog(null, "Bienvenido!....");
                 BdIndigenas panta = new BdIndigenas(control, usr);
                 panta.setVisible(true);
                 panta.setLocationRelativeTo(null);
                 this.dispose();
+            } else {
+                JOptionPane.showMessageDialog(null, "Usuario o Clave invalida intenta de nuevo!....");
             }
             if ("usuario".equals(rol)) {
                 JOptionPane.showMessageDialog(null, "Bienvenido!....");
@@ -246,17 +246,17 @@ public class LoginInicial extends javax.swing.JFrame {
         } else {
             JOptionPane.showMessageDialog(null, "Usuario o Clave invalida intenta de nuevo!....");
         }
-    }//GEN-LAST:event_btnIngresarActionPerformed
+    }// GEN-LAST:event_btnIngresarActionPerformed
 
-    private void btnIngresarMouseEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnIngresarMouseEntered
+    private void btnIngresarMouseEntered(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnIngresarMouseEntered
         btnIngresar.setForeground(Color.white);
         btnIngresar.setBackground(new Color(86, 174, 244));
-    }//GEN-LAST:event_btnIngresarMouseEntered
+    }// GEN-LAST:event_btnIngresarMouseEntered
 
-    private void btnIngresarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnIngresarMouseExited
-        btnIngresar.setForeground(new Color(0,204,204));
-        btnIngresar.setBackground(new Color(86, 174, 244,50));
-    }//GEN-LAST:event_btnIngresarMouseExited
+    private void btnIngresarMouseExited(java.awt.event.MouseEvent evt) {// GEN-FIRST:event_btnIngresarMouseExited
+        btnIngresar.setForeground(new Color(0, 204, 204));
+        btnIngresar.setBackground(new Color(86, 174, 244, 50));
+    }// GEN-LAST:event_btnIngresarMouseExited
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnIngresar;
